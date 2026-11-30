@@ -26,8 +26,8 @@ An iPhone app for public transport in Geneva: live departures from the stop you 
 
 ## Tools
 
-**Languages:** Rust, Swift, Kotlin, TypeScript, Python
-**Apps and graphics:** SwiftUI, Jetpack Compose, wgpu, FFmpeg
-**Backend and web:** Supabase, Cloudflare Workers
-**AI:** Claude Code, MCP, image, video and audio models
-**Infrastructure:** NixOS, GitHub Actions, Tailscale
+- **Languages:** Rust, Swift, Kotlin, TypeScript, Python
+- **Apps and graphics:** SwiftUI, Jetpack Compose, wgpu, FFmpeg
+- **Backend and web:** Supabase, Cloudflare Workers
+- **AI:** Claude Code, MCP, image, video and audio models
+- **Infrastructure:** NixOS, GitHub Actions, Tailscale
