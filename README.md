@@ -1,27 +1,33 @@
 # Ludovic Marie
 
-Software developer in Geneva, Switzerland. I design products and build them with AI agents: I decide what the software should do and how it should feel, agents write the code, and every release goes through tests and CI before it ships.
+Software developer and creator in Geneva, Switzerland. I design products and build them with AI agents: I decide what the software should do and how it should feel, agents write the code, and every release goes through tests and CI before it ships. From 2027, a Bachelor in AI at EPFL.
 
-[lu4ovic.com](https://lu4ovic.com) · [X](https://x.com/lu4ovic) · [YouTube](https://youtube.com/@lu4ovic) · [Discord](https://discord.gg/playhorizon)
+[lu4ovic.com](https://lu4ovic.com) · [YouTube](https://www.youtube.com/@lu4ovic) · [Twitch](https://www.twitch.tv/lu4ovic)
 
-## Main project: Horizon
+## Videos and streams: lu4ovic
 
-A Rust reimplementation of Minecraft: Java Edition 26.3, built for one-to-one parity and checked against the game itself: all 281 of its vanilla harnesses match, on Linux and macOS. The client is playable on Linux, macOS and Windows, and a launcher installs and updates it. You need your own copy of Minecraft; not affiliated with Mojang or Microsoft.
+gta 6 live on twitch, the best of it on youtube. Tech and gaming, in French.
 
-[Download the launcher](https://github.com/ludovic111/horizon/releases?q=launcher-v&expanded=true) · [GitHub](https://github.com/ludovic111/horizon) · [Discord](https://discord.gg/playhorizon) · [Website](https://playhorizon.dev)
+[YouTube](https://www.youtube.com/@lu4ovic) · [Twitch](https://www.twitch.tv/lu4ovic)
 
 ## With Raphaël Herrera: DISPO
 
-[DISPO](https://dispoapp.net) is a joint project with Raphaël Herrera, its co-creator, and separate from my solo work. A mobile app for musicians: find someone available to step in for a gig or rehearsal, and run your bands. On the App Store for iPhone, Android coming. In active development.
+[DISPO](https://dispoapp.net) is a joint project with Raphaël Herrera, its co-creator. A mobile app for musicians: find someone available to step in for a gig or rehearsal, run your bands, and keep your repertoire. On the App Store for iPhone, and on Android from [dispoapp.net](https://dispoapp.net/app).
+
+## douze
+
+An iPhone app for public transport in Geneva: live departures from the stop you are at, journeys guided step by step, disruptions as they happen, and trams and buses on a 3D map. SwiftUI on top of an engine written in Rust. Free, no account, no ads. In TestFlight, on its way to the App Store. [douze.dev](https://douze.dev)
+
+## Founder of Horizon
+
+[Horizon](https://playhorizon.dev) is Minecraft: Java Edition 26.3 rewritten from scratch in Rust, checked against the original by more than 300 differential harnesses and playable on Linux, macOS and Windows. I founded it in October 2026; it is now community-led, run by a council of its most active contributors, with more than 300 people contributing. You need your own copy of Minecraft; not affiliated with Mojang or Microsoft.
+
+[Website](https://playhorizon.dev) · [Discord](https://discord.gg/playhorizon)
 
 ## Tools
 
-**Languages:** Rust, Swift, Kotlin, TypeScript, Python, C++
-**Desktop and graphics:** GPUI, wgpu, Vulkan, FFmpeg
-**Mobile and web:** SwiftUI, Jetpack Compose, React, Vite, Supabase
-**AI:** Claude Code, MCP, local and hosted image, video and audio models
-**Infrastructure:** NixOS, GitHub Actions on self-hosted Linux and macOS runners, signed and notarized macOS releases
-
-## Support
-
-If my open-source work is useful to you, you can [sponsor it on GitHub](https://github.com/sponsors/ludovic111).
+**Languages:** Rust, Swift, Kotlin, TypeScript, Python
+**Apps and graphics:** SwiftUI, Jetpack Compose, wgpu, FFmpeg
+**Backend and web:** Supabase, Cloudflare Workers
+**AI:** Claude Code, MCP, image, video and audio models
+**Infrastructure:** NixOS, GitHub Actions, Tailscale
